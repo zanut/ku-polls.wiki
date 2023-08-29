@@ -1,8 +1,7 @@
 Ku polls Project documents.
 
+* [[Home]]
 * [[Vision Statement]]
 * [[Requirements]]
 * [[Development Plan]]
 * [[iteration 1 Plan]]
-* [[iteration 2 Plan]]
-* [[Project Board]]
