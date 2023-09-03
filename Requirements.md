@@ -1,6 +1,5 @@
-
-1. Visitors can view a list of polls questions and vote on it.  
-2. Polls have a published date, and visitors cannot view them before that date.
-3. Visitor's vote is counted correctly and they can see the total votes after voting.
-4. Only those who are authorized (admin) can create and edit polls.
-5. The poll questions and responses are saved in a database.
+1. Guests have the option to peruse a catalog of poll inquiries and cast their votes.
+2. Polls come with a designated release date, and they remain hidden to visitors until that date.
+3. Votes from visitors are accurately tallied, and they can access the overall vote count post-voting.
+4. Only individuals with authorization (admin privileges) are allowed to generate and modify polls.
+5. The poll queries and responses are stored in a database for record-keeping.
