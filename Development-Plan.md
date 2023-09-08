@@ -38,6 +38,9 @@ At the start of each iteration, the project pland and project requirements are r
 |:---:|:----|
 |1|Application displays a list of active polls and allows voting on each poll.|
 ||Application shows total "votes" for each choice in a poll. The results are persistent across restarts.|
+|2|A poll's end date is added.|
+||Added Back button.|
+||URLs for unreleased polls are automatically redirected to the polls list page.|
 
 ## Technology and Tools
 * Python programming language to implement the application.
