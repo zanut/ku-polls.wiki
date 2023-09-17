@@ -16,3 +16,6 @@ Other objectives include adding an end date to polls, improving the navigation a
 1. A poll's end date is added.  
 2. Added Back button.
 3. When a visitor inputs a URL for an unreleased poll, they are automatically redirected to the polls list page.
+
+## Task  
+All tasks were recorded on the [Project Board for Iteration 2](https://github.com/users/zanut/projects/2/views/3).
