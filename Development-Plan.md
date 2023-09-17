@@ -41,6 +41,8 @@ At the start of each iteration, the project pland and project requirements are r
 |2|A poll's end date is added.|
 ||Added Back button.|
 ||URLs for unreleased polls are automatically redirected to the polls list page.|
+|3|Added Login/out|
+||1 vote per user|
 
 ## Technology and Tools
 * Python programming language to implement the application.
