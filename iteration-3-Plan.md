@@ -15,4 +15,4 @@ The polls application offers visitor authentication and permits each visitor to 
 2. 1 vote per user
 
 ## Task  
-All tasks were recorded on the [Project Board for Iteration 3](https://github.com/users/zanut/projects/2/views/4).
+All tasks were recorded on the [Project Board for Iteration 3](https://github.com/users/zanut/projects/2/views/4?filterQuery=iteration%3AIteration3+).
