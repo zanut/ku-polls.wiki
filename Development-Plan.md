@@ -43,6 +43,8 @@ At the start of each iteration, the project pland and project requirements are r
 ||URLs for unreleased polls are automatically redirected to the polls list page.|
 |3|Added Login/out|
 ||1 vote per user|
+|4|Implement guide how to install|
+||Create Tag&Release |
 
 ## Technology and Tools
 * Python programming language to implement the application.
